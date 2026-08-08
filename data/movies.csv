@@ -1,0 +1,11 @@
+movie_id,title,year,genres,tags,avg_rating
+1,The Silent Horizon,2018,Sci-Fi|Drama,space exploration|isolation|slow-burn,4.3
+2,Laugh Track,2016,Comedy,workplace|sitcom-style|witty,3.8
+3,Midnight Pursuit,2020,Action|Thriller,heist|car-chase|betrayal,4.1
+4,Hearts in Autumn,2015,Romance|Drama,slow-burn|small-town|emotional,4.0
+5,The Last Algorithm,2021,Sci-Fi|Thriller,artificial-intelligence|conspiracy|tense,4.5
+6,Kitchen Chaos,2019,Comedy|Family,cooking|slapstick|feel-good,3.6
+7,Shadows of the Empire,2017,Action|Fantasy,swordplay|kingdom|betrayal,4.2
+8,Quiet Waters,2014,Drama,grief|small-town|philosophical,4.0
+9,Neon Getaway,2022,Action|Sci-Fi,heist|near-future|fast-paced,4.4
+10,The Understudy,2013,Drama|Romance,theater|second-chances|emotional,3.9
